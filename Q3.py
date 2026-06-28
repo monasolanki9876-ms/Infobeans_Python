@@ -1,0 +1,5 @@
+print("=== Resume ===")
+print("Name: Mona Solanki ")
+print("Email: monasolanki1234@gmail.com ")
+print("Skillls:\n-Java\n-HTML & CSS\n-Problem Solving" )
+print("Experience: 2 years at XYZ Ltd.")
